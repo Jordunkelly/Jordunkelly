@@ -1,15 +1,15 @@
 # Jordan R. Kelly
 
-Technical Lead, DoD. Pennsylvania.
+Principal Software Engineer. Pennsylvania.
 [jordunkelly.github.io](https://jordunkelly.github.io)
 
-By day I build Oracle and PL/SQL systems for the Navy. The kind that have to work the first time, for people who can't afford for them not to.
+For six years I built Oracle and PL/SQL systems for the Navy. The kind that have to work the first time, for people who can't afford for them not to.
 
-By night I build the things I wish already existed.
+The rest of the time I build the things I wish already existed.
 
-Eleven years in, and the part I still like best is the moment a system stops being an idea and turns into something you can actually install.
+Twelve years in, and the part I still like best is the moment a system stops being an idea and turns into something you can actually install.
 
-## Hoard v1.0.0, private beta
+## Hoard v1.0.0
 
 Every personal finance app wants your bank password or a Plaid token. I didn't want to hand mine over, so I built the one that doesn't ask.
 
@@ -33,11 +33,11 @@ I like problems where the constraint is the design. Hoard isn't allowed to phone
 
 I read the RFC. I write the test. I ship the installer. Then I use the thing myself until something about it annoys me, and I go fix that. Repeat until it stops annoying me. Honestly, that loop is most of what I know how to do.
 
-Day job runs on the same discipline from the other end. Three applications are mine and I'm technical lead for two developers. Agile team, work tracked in Azure DevOps Boards, and a live object Oracle deployment model where the release pipeline is mine to build and mine to answer for. Last cycle was 71,000 lines over four months. One major bug on release day, fixed in minutes. That number is the whole job.
+The Navy work ran on the same discipline from the other end. Three applications were mine and I was technical lead for three developers. Agile team, work tracked in Azure DevOps Boards, and a deployment model where the release pipeline was mine to build and mine to answer for. Last cycle was 71,000 lines over four months. One major bug on release day, fixed in minutes. That number is the whole job.
 
-None of it stands alone either. Data moves in and out over APIs to DAAS and DLA, so half of an integration is agreeing the contract with another agency's team and the other half is living with what you agreed.
+None of it stood alone either. Data moved in and out over APIs to other agency systems, so half of an integration is agreeing the contract with somebody else's team and the other half is living with what you agreed.
 
-There's no Git on that stack, which is a funny thing to write on GitHub. The rollback the platform hands you snapshots compiled object text into a table and reverts to that compile, and it is not guaranteed to come back. So the real discipline is my own object snapshots and pre staged backups on every promotion through preprod. You learn to keep the blast radius small.
+There was no Git on that stack, which is a funny thing to write on GitHub. The rollback the platform hands you snapshots compiled object text into a table and reverts to that compile, and it is not guaranteed to come back. So the real discipline was my own object snapshots and pre staged backups on every promotion through preprod. You learn to keep the blast radius small.
 
 I make my own art, too. The sprites, the gifs, the video, the whole 8 bit look of Hoard. That runs through the Grok API and its studio tooling instead of getting farmed out, and going from an idea to a finished asset in an afternoon quietly changes what one person is allowed to attempt.
 
@@ -57,4 +57,8 @@ Assets: `Grok Imagine` for sprites, gifs, and video
 
 Taking Hoard from private beta to a public paid release. Code signing and storefront distribution.
 
+Working through the AWS Solutions Architect Associate. Twelve years of building the application side, and I want the same depth on what it runs on.
+
 Mail auth is staying on direct IMAP over TLS. I looked at moving to OAuth2 and decided against it: I'm not interested in holding an API key that can read a user's mailbox, and I don't think users should have to grant one to a finance app that never phones home. Where a provider still allows a direct IMAP connection the user sets up themselves, Hoard supports it. Where a provider has closed that door, I'd rather publish the compatibility list and say so plainly than pretend the door is open.
+
+And I'm looking for the next one. Cleared work, remote, somewhere the hard constraint is the interesting part. [Resume](https://jordunkelly.github.io) if you want the long version.
