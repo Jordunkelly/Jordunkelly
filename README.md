@@ -7,7 +7,7 @@ For six years I built Oracle and PL/SQL systems for the Navy. The kind that have
 
 The rest of the time I build the things I wish already existed.
 
-Twelve years in, and the part I still like best is the moment a system stops being an idea and turns into something you can actually install.
+Thirteen years in, and the part I still like best is the moment a system stops being an idea and turns into something you can actually install.
 
 ## Hoard v1.0.0
 
@@ -57,7 +57,7 @@ Assets: `Grok Imagine` for sprites, gifs, and video
 
 Taking Hoard from private beta to a public paid release. Code signing and storefront distribution.
 
-Working through the AWS Solutions Architect Associate. Twelve years of building the application side, and I want the same depth on what it runs on.
+Working through the AWS Solutions Architect Associate. Thirteen years of building the application side, and I want the same depth on what it runs on.
 
 Mail auth is staying on direct IMAP over TLS. I looked at moving to OAuth2 and decided against it: I'm not interested in holding an API key that can read a user's mailbox, and I don't think users should have to grant one to a finance app that never phones home. Where a provider still allows a direct IMAP connection the user sets up themselves, Hoard supports it. Where a provider has closed that door, I'd rather publish the compatibility list and say so plainly than pretend the door is open.
 
