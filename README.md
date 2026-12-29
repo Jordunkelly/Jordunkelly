@@ -53,9 +53,9 @@ Enterprise work taught me the discipline. Side projects are where I get to find 
 
 ## Tools of the trade
 
-Build: `Oracle 19c` `PL/SQL` `Databricks` `Java` `Python` `TypeScript` `React` `Next.js 15` `Electron` `Prisma` `SQLite` `Tailwind` `PHP` `Vitest` `Playwright`
+Build: `Oracle 19c` `PL/SQL` `SQL Server` `Databricks` `Java` `Python` `Node.js` `TypeScript` `React` `Next.js 15` `Electron` `Prisma` `SQLite` `Tailwind` `PHP` `Vitest` `Playwright`
 
-Ship: `Azure DevOps` `GitLab` `CI/CD` `Git` `Inno Setup` `code signing`
+Ship: `Azure DevOps` `GitLab` `CI/CD` `Git` `Linux` `Inno Setup` `code signing`
 
 Agents and models: `Claude Code` `Antigravity` `MCP` `Claude API` `Grok API` `OpenAI API` `Gemini`
 
