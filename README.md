@@ -27,7 +27,7 @@ My studio for games, apps and watch faces. Two things on the bench.
 
 **Lift Off.** A Garmin watch face that looks like a 1980s sport watch, with a tiny space game inside. Your steps move the astronaut.
 
-**Hoard: Kanis.** The next game. It isn't out yet, so that is all I'll say.
+**Hoard: Kanis.** A top down action RPG in pixel art, for PC. Seven scientists went down to survey a planet, and then it went silent. The Warden gets sent down to find out why. It isn't out yet, and the [studio page](https://github.com/JortanStudios) has more.
 
 ## Also on the bench
 
